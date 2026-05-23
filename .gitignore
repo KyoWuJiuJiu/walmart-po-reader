@@ -1,0 +1,14 @@
+# Output Excel files (generated)
+*.xlsx
+!Walmart_PO_Template_Test.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# macOS
+.DS_Store
