@@ -391,28 +391,33 @@ def copy_factory_template(wb, template_sheet_name, new_sheet_name):
 def ensure_rtf_conversion(txt_dir='_rtf_txt'):
     """Convert poDel*.rtf files to text if text files don't exist yet."""
     import glob
-    rtf_files = sorted(glob.glob('poDel*.rtf'))
     txt_files = sorted(glob.glob(f'{txt_dir}/poDel*.txt'))
     
+    # If txt files already exist, no conversion needed
+    if txt_files:
+        return True
+    
+    # Try to find and convert RTF files
+    rtf_files = sorted(glob.glob('poDel*.rtf'))
     if not rtf_files:
-        print("No poDel*.rtf files found in current directory.")
+        print(f"✗ No poDel*.rtf or poDel*.txt files found in {txt_dir}.")
+        print(f"  CWD contents: {os.listdir('.')}")
         return False
     
-    if rtf_files and not txt_files:
-        print(f"\n📄 Converting {len(rtf_files)} RTF files to text...")
-        try:
-            from rtf_parser import convert_all_rtfs
-            convert_all_rtfs('.', txt_dir)
-        except (RuntimeError, ImportError):
-            # Fall back to textutil
-            import subprocess
-            os.makedirs(txt_dir, exist_ok=True)
-            for f in rtf_files:
-                fname = os.path.basename(f)
-                out = f'{txt_dir}/{fname.replace(".rtf", ".txt")}'
-                print(f"  Converting {fname} via textutil...")
-                subprocess.run(['textutil', '-convert', 'txt', f, '-output', out], check=True, timeout=30)
-        print("Done.")
+    print(f"\n📄 Converting {len(rtf_files)} RTF files to text...")
+    try:
+        from rtf_parser import convert_all_rtfs
+        convert_all_rtfs('.', txt_dir)
+    except (RuntimeError, ImportError):
+        # Fall back to textutil
+        import subprocess
+        os.makedirs(txt_dir, exist_ok=True)
+        for f in rtf_files:
+            fname = os.path.basename(f)
+            out = f'{txt_dir}/{fname.replace(".rtf", ".txt")}'
+            print(f"  Converting {fname} via textutil...")
+            subprocess.run(['textutil', '-convert', 'txt', f, '-output', out], check=True, timeout=30)
+    print("Done.")
     return True
 
 
