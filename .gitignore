@@ -12,3 +12,8 @@ venv/
 
 # macOS
 .DS_Store
+
+# Office temp files
+~$*
+*~
+*.tmp
