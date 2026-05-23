@@ -126,5 +126,5 @@ else:
 st.markdown("---")
 st.markdown(
     "Made with ❤️ for Kyo's team · "
-    "[GitHub](https://github.com/)"
+    "[GitHub](https://github.com/KyoWuJiuJiu/walmart-po-reader)"
 )

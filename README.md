@@ -1,28 +1,56 @@
-# Walmart PO Batch Processor - Web App
+# Walmart PO Batch Processor
 
-## What it does
-Upload Walmart PO RTF files → get a standardized Excel workbook with all PO data organized by factory.
+**Upload Walmart PO RTF files → get a standardized Excel workbook with all PO data organized by factory.**
 
-## How to deploy (Streamlit Cloud - FREE)
+A standalone web app for Kyo's team to process Walmart Import Purchase Orders. No installation needed — just open the URL in a browser.
 
-1. Fork/push this code to a GitHub repository
-2. Go to https://streamlit.io/cloud
-3. Sign in with GitHub
-4. Click "New app" → select your repo → set Main file path to `app.py`
-5. Deploy!
-6. Share the resulting URL with your colleagues
+## 🌐 Live App (Streamlit Cloud)
 
-Live demo URL after deploy: `https://your-app-name.streamlit.app`
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://walmart-po-reader.streamlit.app)
 
-## Local development
+After deploying (see below), share the URL with your colleagues. They upload `.rtf` files and download the Excel — that's it.
+
+## 🚀 Deploy (one-time, 2 minutes)
+
+1. Go to **[streamlit.io/cloud](https://streamlit.io/cloud)** and sign in with GitHub
+2. Click **"New app"** → select `KyoWuJiuJiu/walmart-po-reader`
+3. Set **Main file path** → `app.py`
+4. Click **"Deploy!"**
+5. ✅ Done! Live at `https://walmart-po-reader.streamlit.app`
+
+## 📦 What it produces
+
+The Excel workbook has 4+ sheets:
+- **PO Information** — all line items from the uploaded POs
+- **Item Material Breakdown** — HTS codes, materials, classifier info
+- **Each CDU Breakdown** — child-item details with quantities
+- **出货清单** (one per factory) — shipping manifest ready for export
+
+## 💻 Local development
+
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## File structure
-- `app.py` — Streamlit web interface (upload RTF → download XLSX)
-- `batch_processor.py` — Core Excel generation logic
-- `rtf_parser.py` — Cross-platform RTF-to-text converter (uses `striprtf`)
-- `Walmart_PO_Template_Test.xlsx` — Excel template with headers & formatting
-- `requirements.txt` — Python dependencies
+## 📁 File structure
+
+```
+├── app.py                   # Streamlit web UI (upload → download)
+├── batch_processor.py       # Core Excel generation engine
+├── rtf_parser.py            # RTF-to-text converter (cross-platform)
+├── Walmart_PO_Template_Test.xlsx  # Excel template with headers & formatting
+├── requirements.txt         # Python deps: streamlit, openpyxl, striprtf
+└── *.rtf                    # Sample PO files for testing
+```
+
+## 🔧 Tech
+
+- **Python 3** — backend processing
+- **Streamlit** — web UI framework
+- **openpyxl** — Excel generation
+- **striprtf** — RTF parsing (pure Python, no system deps)
+
+---
+
+Made with ❤️ for Kyo's team · [GitHub](https://github.com/KyoWuJiuJiu/walmart-po-reader)
