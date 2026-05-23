@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
-Batch Walmart PO RTF Parser - v3
+Batch Walmart PO RTF Parser - v4
 - Each unique PO processed only once (avoid duplication across overlapping RTF files)
-- Material-to-item assignment via keyword phrase matching (>50% word overlap)
+- Material info extracted per-pack-section (materials belong to the pack whose
+  Pack Description follows the tariff block in the RTF)
 - Factory sheets copy template headers (rows 1-7) with full formatting
 - Thin borders + Calibri 9pt applied to all data rows
 """
@@ -75,9 +76,78 @@ def group_po_pages(text):
         po_groups[po_num].append(page)
     return {pn: '\n'.join(pp) for pn, pp in po_groups.items()}
 
+# ─── Material Parser (works on any text section) ────────────────────────────
+
+def parse_materials(text_section):
+    """
+    Parse tariff/material entries from a text section.
+    Returns a list of material dicts.
+    Works on any text — finds the first TARIFF# header and extracts entries after it.
+    """
+    materials = []
+    # Skip to the TARIFF# header
+    ti = text_section.find('TARIFF#')
+    if ti < 0:
+        return materials
+
+    tariff_content = text_section[ti:]
+
+    # Find consecutive HTS entries
+    hts_pat = re.compile(r'\b(\d{4}\.\d{2}\.\d{2}\.\d{2})\s+')
+    entries = list(hts_pat.finditer(tariff_content))
+    if not entries:
+        return materials
+
+    for i, m in enumerate(entries):
+        start = m.start()
+        end = entries[i+1].start() if i+1 < len(entries) else len(tariff_content)
+        entry_text = tariff_content[start:end]
+        hts_code = m.group(1)
+
+        customs_desc = clean_val(entry_text.split('\n')[0][len(hts_code)+1:]) if '\n' in entry_text else ''
+        if not customs_desc:
+            customs_desc = clean_val(entry_text.split('\n')[0].replace(hts_code, '', 1))
+
+        common_name = ''
+        cn = re.search(r'COMMON NAME:\s*(.+?)$', entry_text, re.MULTILINE)
+        if cn: common_name = clean_val(cn.group(1))
+
+        material_desc = ''
+        md = re.search(r'MATERIAL DESC:\s*(.+?)$', entry_text, re.MULTILINE)
+        if md: material_desc = clean_val(md.group(1))
+
+        classifier = ''
+        ct = re.search(r'CLASSIFIER TYPE:\s*(COPIED QUOTE|WALMART)', entry_text)
+        if ct: classifier = clean_val(ct.group(1))
+
+        trade_war = ''
+        tw = re.search(r'2nd TARIFF#:\s*([\d.]+)\s*\.?\s*(.+?)$', entry_text, re.MULTILINE)
+        if tw:
+            tw_code = clean_val(tw.group(1))
+            tw_desc = clean_val(tw.group(2))
+            trade_war = f'{tw_code} {tw_desc}'
+
+        materials.append({
+            'hts': hts_code, 'custom_name': customs_desc,
+            'common_name': common_name, 'material': material_desc,
+            'classifier': classifier, 'trade_war': trade_war,
+        })
+
+    return materials
+
+
 # ─── PO Parser ───────────────────────────────────────────────────────────────
 
 def parse_po(po_text, po_number):
+    """
+    Parse a single PO's text.
+    Returns a list of pack dicts, each with:
+      - PO-level fields (po, dc, dates, factory, remark)
+      - Pack-level fields (item_nbr, description, costs, dimensions, etc.)
+      - 'cdu_children' — list of child-item dicts
+      - 'materials' — list of material dicts parsed from the section
+                       preceding this pack's Pack Description
+    """
     result_data = []
     dc = '???'
     ship_date = cancel_date = in_store_date = None
@@ -122,20 +192,40 @@ def parse_po(po_text, po_number):
     if pack_comments_text:
         full_remark = (full_remark + '\n' + pack_comments_text) if full_remark else pack_comments_text
 
+    # ── Split PO text into per-pack sections, each with its own material block ──
     pack_starts = [m.start() for m in re.finditer(r'Pack Description:', po_text)]
+
     for ps_idx, ps_start in enumerate(pack_starts):
+        # Determine pack section boundaries (same as before)
         if ps_idx + 1 < len(pack_starts):
             ps_end = pack_starts[ps_idx + 1]
         else:
             pc_pos = po_text.find('PACK COMMENTS:', ps_start)
             ps_end = pc_pos if pc_pos > ps_start else len(po_text)
         pack_section = po_text[ps_start:ps_end]
+
+        # Determine the section that contains materials for this pack:
+        #   Pack #1: from PO text start → first Pack Description
+        #   Pack #N: from previous Pack Description → this Pack Description
+        if ps_idx == 0:
+            mat_section = po_text[:ps_start]
+        else:
+            mat_section = po_text[pack_starts[ps_idx-1]:ps_start]
+
+        # Parse materials from the section preceding this pack
+        mats = parse_materials(mat_section)
+
+        # Parse the pack itself
         pack_result = parse_pack(pack_section, po_number, dc, factory_nbr, factory_name,
-                                ship_date, cancel_date, in_store_date,
-                                total_cartons, total_qty, full_remark)
+                                 ship_date, cancel_date, in_store_date,
+                                 total_cartons, total_qty, full_remark)
+
         if pack_result:
+            pack_result['materials'] = mats
             result_data.append(pack_result)
+
     return result_data
+
 
 def parse_pack(text, po_number, dc, factory_nbr, factory_name,
               ship_date, cancel_date, in_store_date,
@@ -183,6 +273,7 @@ def parse_pack(text, po_number, dc, factory_nbr, factory_name,
         'factory_nbr': factory_nbr, 'factory_name': factory_name,
         'remark': remark, 'is_single_item_pack': is_single,
         'cdu_children': cdu_children,
+        'materials': [],
     }
 
 def parse_cdu(text, vendor_stock, case_pack, is_single, customer_item):
@@ -262,105 +353,10 @@ def parse_cdu(text, vendor_stock, case_pack, is_single, customer_item):
     return children
 
 
-def parse_materials_from_po(po_text):
-    materials = []
-    tariff_header = re.search(r'TARIFF#\s+CUSTOMS DESCRIPTION[\s_]+', po_text)
-    if not tariff_header: return materials
-    tariff_content = po_text[tariff_header.end():]
-
-    entries = re.findall(
-        r'(\d{4}\.\d{2}\.\d{2}\.\d{2})\s+(.+?)(?=\d{4}\.\d{2}\.\d{2}\.\d{2}|\Z)',
-        tariff_content, re.DOTALL
-    )
-    if not entries:
-        entries = re.findall(
-            r'(\d{2}\.\d{2}\.\d{2}\.\d{2})\s+(.*?)(?=\n\s*\d{2}\.\d{2}\.\d{2}\.\d{2}|\Z)',
-            tariff_content, re.DOTALL
-        )
-    if not entries:
-        es = list(re.finditer(r'\b(\d{4}\.\d{2}\.\d{2}\.\d{2})\s+', tariff_content))
-        for i, m in enumerate(es):
-            start = m.start()
-            end = es[i+1].start() if i+1 < len(es) else len(tariff_content)
-            et = tariff_content[start:end]
-            hts = m.group(1)
-            materials.append(parse_single_tariff_entry(et, hts))
-        return materials
-
-    for hts_code, entry_text in entries:
-        materials.append(parse_single_tariff_entry(entry_text, hts_code))
-    return materials
-
-def parse_single_tariff_entry(entry_text, hts_code):
-    hts_code = clean_val(hts_code)
-    customs_desc = clean_val(entry_text.split('\n')[0])
-    common_name = ''
-    cn = re.search(r'COMMON NAME:\s*(.+?)$', entry_text, re.MULTILINE)
-    if cn: common_name = clean_val(cn.group(1))
-    material_desc = ''
-    md = re.search(r'MATERIAL DESC:\s*(.+?)$', entry_text, re.MULTILINE)
-    if md: material_desc = clean_val(md.group(1))
-    classifier = ''
-    ct = re.search(r'CLASSIFIER TYPE:\s*(COPIED QUOTE|WALMART)', entry_text)
-    if ct: classifier = clean_val(ct.group(1))
-    trade_war = ''
-    tw = re.search(r'2nd TARIFF#:\s*([\d.]+)\s*\.?\s*(.+?)$', entry_text, re.MULTILINE)
-    if tw:
-        tw_code = clean_val(tw.group(1))
-        tw_desc = clean_val(tw.group(2))
-        trade_war = f'{tw_code} {tw_desc}'
-    return {
-        'item': '', 'desc': customs_desc, 'hts': hts_code,
-        'custom_name': customs_desc, 'common_name': common_name,
-        'material': material_desc, 'classifier': classifier, 'trade_war': trade_war,
-    }
-
-
-def assign_materials_to_items(packs, materials, primary_item=None):
-    """
-    Assign materials to items using phrase-level keyword matching.
-    - Single-item PO: all materials go to that item.
-    - Multi-item PO: assign by keyword overlap (>50% of common-name words).
-      Unmatched materials go to PRIMARY item only.
-    """
-    if not packs or not materials: return []
-    result = []
-    pack_list = [(p['description'], p['item_nbr']) for p in packs if p['description'] and p['item_nbr']]
-    if not pack_list: return []
-    is_multi = len(pack_list) > 1
-
-    for m in materials:
-        common_name = m.get('common_name', '').upper()
-        common_words = [w for w in re.split(r'[\s,\-&/]+', common_name) if len(w) >= 3]
-        num_words = len(common_words)
-
-        for desc, item_nbr in pack_list:
-            desc_upper = desc.upper()
-            desc_words = [w for w in re.split(r'[\s,\-&/]+', desc_upper) if len(w) >= 3]
-
-            is_primary_item = (primary_item and str(item_nbr) == str(primary_item))
-
-            if not is_multi:
-                # Single-item PO: all materials go to the only item
-                result.append({**m, 'item': item_nbr, 'desc': desc})
-                continue
-
-            # For multi-item PO: PRIMARY item gets ALL materials unconditionally.
-            # Secondary items get materials only if keyword overlapping threshold is met.
-            if is_primary_item:
-                result.append({**m, 'item': item_nbr, 'desc': desc})
-            else:
-                match_count = 0
-                for cw in common_words:
-                    for dw in desc_words:
-                        if cw in dw or dw in cw:
-                            match_count += 1
-                            break
-                threshold = num_words // 2  # need >50%
-                if match_count > threshold:
-                    result.append({**m, 'item': item_nbr, 'desc': desc})
-
-    return result
+# ─── OLD functions removed ────────────────────────────────────────────────
+# parse_materials_from_po() — replaced by parse_materials()
+# assign_materials_to_items() — no longer needed; materials are extracted
+#   per-pack-section, inherently paired with the correct pack
 
 
 # ─── Template helper for factory sheets ────────────────────────────────────
@@ -392,18 +388,18 @@ def ensure_rtf_conversion(txt_dir='_rtf_txt'):
     """Convert poDel*.rtf files to text if text files don't exist yet."""
     import glob
     txt_files = sorted(glob.glob(f'{txt_dir}/poDel*.txt'))
-    
+
     # If txt files already exist, no conversion needed
     if txt_files:
         return True
-    
+
     # Try to find and convert RTF files
     rtf_files = sorted(glob.glob('poDel*.rtf'))
     if not rtf_files:
         print(f"✗ No poDel*.rtf or poDel*.txt files found in {txt_dir}.")
         print(f"  CWD contents: {os.listdir('.')}")
         return False
-    
+
     print(f"\n📄 Converting {len(rtf_files)} RTF files to text...")
     try:
         from rtf_parser import convert_all_rtfs
@@ -423,7 +419,7 @@ def ensure_rtf_conversion(txt_dir='_rtf_txt'):
 
 def main():
     txt_dir = '_rtf_txt'
-    
+
     # Auto-convert RTF files if needed
     if not ensure_rtf_conversion(txt_dir):
         return
@@ -443,38 +439,35 @@ def main():
         po_groups = group_po_pages(text)
         for po_num, po_text in po_groups.items():
             if po_num not in po_data:
-                po_data[po_num] = {'packs': None, 'materials': None, 'primary_item': ''}
+                po_data[po_num] = {'packs': None, 'primary_item': ''}
 
             # Use FIRST file's primary item (files sorted alphabetically)
             if primary_item and not po_data[po_num]['primary_item']:
                 po_data[po_num]['primary_item'] = primary_item
 
-            # Parse packs and materials only once
+            # Parse packs only once (materials now embedded in each pack)
             if po_data[po_num]['packs'] is None:
                 po_data[po_num]['packs'] = parse_po(po_text, po_num)
-            if po_data[po_num]['materials'] is None:
-                po_data[po_num]['materials'] = parse_materials_from_po(po_text)
 
-    # ── Phase 2: Assign materials per unique PO ──
+    # ── Phase 2: Collect all pack data and per-pack materials ──
     all_packs = []
-    all_materials = []
+    all_materials = []  # each material dict includes 'item_nbr' context
     print(f"\n{'='*60}")
     print("📄 Processing unique POs...")
     print(f"{'='*60}")
     for po_num, data in po_data.items():
         packs = data['packs'] or []
-        mats = data['materials'] or []
-        primary_item = data.get('primary_item', '') or None
-
         all_packs.extend(packs)
 
-        if packs and mats:
-            assigned = assign_materials_to_items(packs, mats, primary_item)
-            all_materials.extend(assigned)
-            print(f"   PO {po_num}: {len(packs)} pack(s), {len(mats)} material(s)"
-                  f" → {len(assigned)} assigned (primary={primary_item})")
-        else:
-            print(f"   PO {po_num}: {len(packs)} pack(s), {len(mats)} material(s)")
+        # Collect materials from each pack, tagged with the pack's item_nbr
+        for p in packs:
+            item_nbr = p.get('item_nbr', '')
+            desc = p.get('description', '')
+            for m in p.get('materials', []):
+                all_materials.append({**m, 'item': item_nbr, 'desc': desc})
+
+        print(f"   PO {po_num}: {len(packs)} pack(s), "
+              f"{sum(len(p.get('materials',[])) for p in packs)} material entries")
 
     print(f"\n{'='*60}")
     print(f"Total unique POs: {len(po_data)}")
@@ -494,7 +487,7 @@ def main():
     deduped_packs = list(seen.values())
     print(f"Packs after dedup: {len(deduped_packs)}")
 
-    # ── Deduplicate materials (case-insensitive) ──
+    # ── Deduplicate materials ──
     seen_mats = set()
     unique_mats = []
     for m in all_materials:

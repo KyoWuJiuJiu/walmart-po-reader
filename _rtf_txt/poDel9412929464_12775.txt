@@ -1,0 +1,1367 @@
+            
+Purchase Order: 1003051190                                                      WAL-MART INC. USA                                      Page: 1
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:18 By: YD8R
+      Quote Id: 21561535                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:55:36 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+   Division: 12                                  Ordering Buyer: KAYLA  KOCHAN                                            Credit Office: WGS SHENZHEN
+ Department: 18                                  Managing Buyer: PAIGE  CHANCE                                         Logistics Office: WGS SHENZHEN
+Destination: UNITED STATES                          Vendor Name: WEVEEL LLC                                             Creation Office: WAL-MART STORES INC
+Host Vendor: 019206-180                              Class Type: A-OVERSEAS MANAGED
+VENDOR#:   36122801          BANK:                         PRIMARY BENEFICIARY: 36122801 SECONDARY BENEFICIARY:        BUYING AGENT1: 881            BUYING AGENT2:        
+.......                      .....                         ....................          ......................        ..............                ..............
+WEVEEL LLC                                                 WEVEEL LLC                                                  WGS SHENZHEN                  
+20 N PENNSYLVANIA AVE                                      20 N PENNSYLVANIA AVE                                       TOWER A UPPERHILLS                                        
+MORRISVILLE PA 190671110                                   MORRISVILLE PA 190671110                                    SOUTH AREA, 5TH FLOOR, NO. 5                              
+UNITED STATES                                              UNITED STATES                                               HUANGGANG ROAD                                            
+                                                                                                                       FUTIAN DISTRICT                                           
+                                                                                                                       SHENZHEN GD 518031 CHINA                                  
+_________________________________________________________________________________________________________________________________________________________________________________
+Notes:               General Comments
+Misc comments        QUOTE COPIED FROM TEMPLATE: 20822637
+Acceptance Clause    This PO will be deemed as accepted unless the supplier notifies the managing office of any requested changes within ten calendar days from
+                     the purchase order creation date. Also, Wal-Mart should not be held liable for any data entry errors in the PO.
+Security             Supplier is responsible for factory  & container security until such time as the container/merchandise is delivered to the ocean terminal,
+                     authorized yard, or consolidation point.  Immediately report container seal changes to the Origin Cargo Manager.
+_________________________________________________________________________________________________________________________________________________________________________________
+DESTINATION                    VENDOR       MASTER   QUANTITY      TOTAL       TOTAL            TOTAL             TOTAL             TOTAL             TOTAL             TOTAL
+                               SHIP DATE    CARTONS   (EA.)       VOLUME      WEIGHT        NET FIRST            LANDED             STORE            RETAIL       STORE GROSS
+                                  CANCEL DATE                     IN CBM      IN KGS.            COST              COST              COST              COST            MARGIN
+_________________________________________________________________________________________________________________________________________________________________________________
+RIDGEVILLE SC FLOW             08/14/2026       949    13,286    20.0334      3796.00         10,654.04         11,983.97         11,999.92         39,592.28        27,592.36USD
+                                   08/21/2026                   707.4728(feet)                          
+  Whse Ship Date: 10/05/2026                                 Country of origin: CHINA                            Place of Possession: NINGBO
+Whse Cancel Date: 10/12/2026                                      Consolidator: EXPEDITORS                                  Incoterm: FOB
+    Loading Port: NINGBO                                        Deconsolidator:                                               Season:  
+  Discharge Port:                                                       Broker: EXPEDITORS                               Event(Date): GMCMASWK40(10/19/2026)
+      Entry Port:                                             Storage Facility:                                        In Store Date: 10/12/2026
+  Transport Mode: OCEAN                                        In Storage Date:                                             WMT Week: 37
+  Warehouse Nmbr: 00000                                      Storage Day Count:                                                  OTB: 2026/10   
+         PO Type: 43                                               Payment Ref:                                               Sample: N
+  Purchase Order: 1003051190                                    Payment Method: Open Account - Cargo Receipt         Business Format: WALMART/SC
+  Container Size: 40' - DRY                                       Net Days Due: 54                           Total Store Cost w/9 FF:    12,266.96USD
+                                                                      Ship Nbr: 1                    Total Store Gross Margin w/9 FF:    27,325.32USD
+
+
+FACTORY: 36111991
+   NINGBO BEILUN QIANYUAN STATIONERY CO.,LTD
+   NO 78 NANHAI ROAD, XINQI TOWN                                                                                                                                             
+   BEILUN DISTRICT NINGBO CHINA                                                                                                                                              
+   NINGBO ZJ 315000 CN                                                                                                                                                       
+
+Ship Comments:
+--------------
+Wal-Mart type (POCO)         PRODUCT LIABILITY INSURANCE REQUIRED                                                                                        
+                             MASS PRODUCTION TESTING REQUIRED                                                     
+                             FACTORY PREQUALIFICATION REQUIRED                                    
+                             BAR CODE LABEL REQUIRED ON EACH EXPORT CARTON
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart ConfidentialPurchase Order: 1003051190                                                      WAL-MART INC. USA                                      Page: 2
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:18 By: YD8R
+      Quote Id: 21561535                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:55:36 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+PRODUCT: 6CT BUBBLES                                                            PRODUCT #: 1
+PRODUCT CLASSIFICATION: 100% bubbles                                                                                                                                          
+Customs program Type: DEFAULT CUSTOMS VALUE
+_____________________________________________________________________________________________________________________________________________________________________________
+TARIFF#         CUSTOMS DESCRIPTION
+_____________________________________________________________________________________________________________________________________________________________________________
+9503.00.00.73    "CHLD PROD" DEFINED IN 15 U.S.C. 2025: OTH THAN INFLATABLE BALLS, ETC.; AGES 3 - 12 YRS
+     COMMON NAME: BUBBLES
+     MATERIAL DESC: 100% bubbles                                                          
+     100.0000%  bubbles                                                               
+                                              CLASSIFIER TYPE: COPIED QUOTE                     ORIGIN COUNTRY: CN        QUOTA CATG:             VISA NUMBER:       
+     DUTY TYPE: REGULAR                    DUTY%:   0.00% DUTY VALUE: 0.8019                          DUTY WGT: 0.0000(KG)     DUTY/KG: 0.0000
+                DUTIABLE:Y                                                                            DUTY QTY: 6.0000(EA)     DUTY/EA: 0.0000
+     HQ RULING NUMBER:                                            PORT RULING NUMBER:                                  ENTRY NUMBER: 
+
+9503.00.00.73    "CHLD PROD" DEFINED IN 15 U.S.C. 2025: OTH THAN INFLATABLE BALLS, ETC.; AGES 3 - 12 YRS
+     COMMON NAME: BUBBLES
+     MATERIAL DESC: 100% bubbles                                                          
+     100.0000%  bubbles                                                               
+                                              CLASSIFIER TYPE: WALMART                          ORIGIN COUNTRY: CN        QUOTA CATG:             VISA NUMBER:       
+     DUTY TYPE: REGULAR                    DUTY%:   0.00% DUTY VALUE: 0.8019                          DUTY WGT: 0.0000(KG)     DUTY/KG: 0.0000
+                DUTIABLE:Y                                                                            DUTY QTY: 6.0000(EA)     DUTY/EA: 0.0000
+     HQ RULING NUMBER:                                            PORT RULING NUMBER:                                  ENTRY NUMBER: 
+_____________________________________________________________________________________________________________________________________________________________________________
+Pack Description: 6CT BUBBLES                                   FINELINE:0354     Pack #: 1                                                               USD                
+   Product Desc1: 6CT BUBBLES                                                                                            FIRST COST                      0.8100              
+   Product Desc2:                                                                                             Defective Allowance %     1.00%            0.0081              
+     Patent Info:                                                                                    Vendor Paid Freight (old FOB C                      0.0000              
+                                                                                                                     NET FIRST COST                      0.8019              
+             VENDOR PACK    WAREHOUSE PACK INTERIOR PACK             Old Qs Nbr: 001-9475656-00                     Brokerage, Ins.      .80%            0.0064              
+             -------------- -------------- -------------        Inspection Code:                          Import Profit Elimination    -3.80%           -0.0305              
+  Pack Type:   CARTON(S)       CARTON(S)                              Product #:                                       WGS SHENZHEN     5.00%            0.0401              
+   Qty (ea):             14             14                             Each Wgt: 4.000                                    Royalty %                      0.0000              
+  Pack Cost:        12.6448        12.6448                              Net Wgt: 3.500                                 Freight Rate     55.7800CR        0.0841              
+Cubic Meter:        0.02111        0.02111                          Net Net Wgt:                                        Duty Amount                      0.0000              
+ Cubic Feet:        0.74549        0.74549                       Modular Length:                                        LANDED COST                      0.9020              
+ Weight KGS:        4.00000        3.50000                        Modular Width:                                          Reserve %      .13%            0.0012              
+ Weight LBS:        8.81849        7.71618                       Modular Height:                                   LANDED + RESERVE                      0.9032              
+Pack Length:         34.000         34.000                             Case UPC:                                    Storage Expense      .00%            0.0000              
+ Pack Width:         27.000         27.000                            Pallet Ti:     6                                   STORE COST                      0.9032              
+Pack Height:         23.000         23.000                            Pallet Hi:     7                                      MARKUP%                     69.6913              
+                                                                                                      Import 9 Digit Vendor Freight     2.23%            0.0201              
+Item (L x W x H):     2.870    13.970    19.380                                                        STORE COST w/ Freight Factor                      0.9233              
+                                                                                                     MARKUP%-Freight Factor Applied                     69.0168              
+ Total Cartons per Line: 949                                                                                                 RETAIL                      2.9800              
+       Quoted each Cost: 0.8100                                   POLYBAG DIRECT PRINT : Not Applicable                                                
+                                                        
+
+
+
+
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart ConfidentialPurchase Order: 1003051190                                                      WAL-MART INC. USA                                      Page: 3
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:18 By: YD8R
+      Quote Id: 21561535                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:55:36 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                                                                        
+       Item Id: 685925897                                                                                               
+       Case Id:                                                                                                         
+  Vendor Stock: 12775                                                                                                   
+Assortment Ind: Single Item Pack                                                                                        
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                   QUANTITY     ITEM NBR                                               MFG STOCK NBR        PRODUCT NBR           UPC NBR
+                                      VNDR STK NBR         ITEM DESCRIPTION1                                 ITEM DESCRIPTION2                        TICKET DESCRIPTION
+                                           UPC DESCRIPTION           SIGNING DESCRIPTION                         UOM QTY       UOM CODE
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                         14     685925897                                                                                    0194689127759
+                                      12775                6CT BUBBLES                                                                                                    
+                                           6CTBUBBLES                MERCHANDISE                                  1.0000       EA
+_____________________________________________________________________________________________________________________________________________________________________________
+ PACK COMMENTS:              GENERAL COMMENTS:
+Wal-Mart type (PICO)         PRODUCT LIABILITY INSURANCE REQUIRED                                                                                        
+                             MASS PRODUCTION TESTING REQUIRED                                                     
+                             FACTORY PREQUALIFICATION REQUIRED                                    
+                             BAR CODE LABEL REQUIRED ON EACH EXPORT CARTON
+Letter of Credit             6CT BUBBLES
+_____________________________________________________________________________________________________________________________________________________________________________
+ PACK FACTORY: 36111991
+    NINGBO BEILUN QIANYUAN STATIONERY CO.,LTD
+    NO 78 NANHAI ROAD, XINQI TOWN
+    BEILUN DISTRICT NINGBO CHINA
+    NINGBO ZJ 315000 CN
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart ConfidentialPurchase Order: 1003051195                                                      WAL-MART INC. USA                                      Page: 1
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:18 By: YD8R
+      Quote Id: 21561551                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:49:58 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+   Division: 12                                  Ordering Buyer: KAYLA  KOCHAN                                            Credit Office: WGS SHENZHEN
+ Department: 18                                  Managing Buyer: PAIGE  CHANCE                                         Logistics Office: WGS SHENZHEN
+Destination: UNITED STATES                          Vendor Name: WEVEEL LLC                                             Creation Office: WAL-MART STORES INC
+Host Vendor: 019206-180                              Class Type: A-OVERSEAS MANAGED
+VENDOR#:   36122801          BANK:                         PRIMARY BENEFICIARY: 36122801 SECONDARY BENEFICIARY:        BUYING AGENT1: 881            BUYING AGENT2:        
+.......                      .....                         ....................          ......................        ..............                ..............
+WEVEEL LLC                                                 WEVEEL LLC                                                  WGS SHENZHEN                  
+20 N PENNSYLVANIA AVE                                      20 N PENNSYLVANIA AVE                                       TOWER A UPPERHILLS                                        
+MORRISVILLE PA 190671110                                   MORRISVILLE PA 190671110                                    SOUTH AREA, 5TH FLOOR, NO. 5                              
+UNITED STATES                                              UNITED STATES                                               HUANGGANG ROAD                                            
+                                                                                                                       FUTIAN DISTRICT                                           
+                                                                                                                       SHENZHEN GD 518031 CHINA                                  
+_________________________________________________________________________________________________________________________________________________________________________________
+Notes:               General Comments
+Misc comments        QUOTE COPIED FROM TEMPLATE: 20822637
+Acceptance Clause    This PO will be deemed as accepted unless the supplier notifies the managing office of any requested changes within ten calendar days from
+                     the purchase order creation date. Also, Wal-Mart should not be held liable for any data entry errors in the PO.
+Security             Supplier is responsible for factory  & container security until such time as the container/merchandise is delivered to the ocean terminal,
+                     authorized yard, or consolidation point.  Immediately report container seal changes to the Origin Cargo Manager.
+_________________________________________________________________________________________________________________________________________________________________________________
+DESTINATION                    VENDOR       MASTER   QUANTITY      TOTAL       TOTAL            TOTAL             TOTAL             TOTAL             TOTAL             TOTAL
+                               SHIP DATE    CARTONS   (EA.)       VOLUME      WEIGHT        NET FIRST            LANDED             STORE            RETAIL       STORE GROSS
+                                  CANCEL DATE                     IN CBM      IN KGS.            COST              COST              COST              COST            MARGIN
+_________________________________________________________________________________________________________________________________________________________________________________
+SAVANNAH-FLOW                  08/14/2026       710     9,940    14.9881      2840.00          7,970.89          8,965.88          8,977.81         29,621.20        20,643.39USD
+                                   08/21/2026                   529.2998(feet)                          
+  Whse Ship Date: 10/05/2026                                 Country of origin: CHINA                            Place of Possession: NINGBO
+Whse Cancel Date: 10/12/2026                                      Consolidator: EXPEDITORS                                  Incoterm: FOB
+    Loading Port: NINGBO                                        Deconsolidator:                                               Season:  
+  Discharge Port:                                                       Broker: EXPEDITORS                               Event(Date): GMCMASWK40(10/19/2026)
+      Entry Port:                                             Storage Facility:                                        In Store Date: 10/12/2026
+  Transport Mode: OCEAN                                        In Storage Date:                                             WMT Week: 37
+  Warehouse Nmbr: 00000                                      Storage Day Count:                                                  OTB: 2026/10   
+         PO Type: 43                                               Payment Ref:                                               Sample: N
+  Purchase Order: 1003051195                                    Payment Method: Open Account - Cargo Receipt         Business Format: WALMART/SC
+  Container Size: 40' - DRY                                       Net Days Due: 54                           Total Store Cost w/9 FF:     9,177.60USD
+                                                                      Ship Nbr: 1                    Total Store Gross Margin w/9 FF:    20,443.60USD
+
+
+FACTORY: 36111991
+   NINGBO BEILUN QIANYUAN STATIONERY CO.,LTD
+   NO 78 NANHAI ROAD, XINQI TOWN                                                                                                                                             
+   BEILUN DISTRICT NINGBO CHINA                                                                                                                                              
+   NINGBO ZJ 315000 CN                                                                                                                                                       
+
+Ship Comments:
+--------------
+Wal-Mart type (POCO)         PRODUCT LIABILITY INSURANCE REQUIRED                                                                                        
+                             MASS PRODUCTION TESTING REQUIRED                                                     
+                             FACTORY PREQUALIFICATION REQUIRED                                    
+                             BAR CODE LABEL REQUIRED ON EACH EXPORT CARTON
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart ConfidentialPurchase Order: 1003051195                                                      WAL-MART INC. USA                                      Page: 2
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:18 By: YD8R
+      Quote Id: 21561551                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:49:58 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+PRODUCT: 6CT BUBBLES                                                            PRODUCT #: 1
+PRODUCT CLASSIFICATION: 100% bubbles                                                                                                                                          
+Customs program Type: DEFAULT CUSTOMS VALUE
+_____________________________________________________________________________________________________________________________________________________________________________
+TARIFF#         CUSTOMS DESCRIPTION
+_____________________________________________________________________________________________________________________________________________________________________________
+9503.00.00.73    "CHLD PROD" DEFINED IN 15 U.S.C. 2025: OTH THAN INFLATABLE BALLS, ETC.; AGES 3 - 12 YRS
+     COMMON NAME: BUBBLES
+     MATERIAL DESC: 100% bubbles                                                          
+     100.0000%  bubbles                                                               
+                                              CLASSIFIER TYPE: COPIED QUOTE                     ORIGIN COUNTRY: CN        QUOTA CATG:             VISA NUMBER:       
+     DUTY TYPE: REGULAR                    DUTY%:   0.00% DUTY VALUE: 0.8019                          DUTY WGT: 0.0000(KG)     DUTY/KG: 0.0000
+                DUTIABLE:Y                                                                            DUTY QTY: 6.0000(EA)     DUTY/EA: 0.0000
+     HQ RULING NUMBER:                                            PORT RULING NUMBER:                                  ENTRY NUMBER: 
+
+9503.00.00.73    "CHLD PROD" DEFINED IN 15 U.S.C. 2025: OTH THAN INFLATABLE BALLS, ETC.; AGES 3 - 12 YRS
+     COMMON NAME: BUBBLES
+     MATERIAL DESC: 100% bubbles                                                          
+     100.0000%  bubbles                                                               
+                                              CLASSIFIER TYPE: WALMART                          ORIGIN COUNTRY: CN        QUOTA CATG:             VISA NUMBER:       
+     DUTY TYPE: REGULAR                    DUTY%:   0.00% DUTY VALUE: 0.8019                          DUTY WGT: 0.0000(KG)     DUTY/KG: 0.0000
+                DUTIABLE:Y                                                                            DUTY QTY: 6.0000(EA)     DUTY/EA: 0.0000
+     HQ RULING NUMBER:                                            PORT RULING NUMBER:                                  ENTRY NUMBER: 
+_____________________________________________________________________________________________________________________________________________________________________________
+Pack Description: 6CT BUBBLES                                   FINELINE:0354     Pack #: 1                                                               USD                
+   Product Desc1: 6CT BUBBLES                                                                                            FIRST COST                      0.8100              
+   Product Desc2:                                                                                             Defective Allowance %     1.00%            0.0081              
+     Patent Info:                                                                                    Vendor Paid Freight (old FOB C                      0.0000              
+                                                                                                                     NET FIRST COST                      0.8019              
+             VENDOR PACK    WAREHOUSE PACK INTERIOR PACK             Old Qs Nbr: 001-9475711-00                     Brokerage, Ins.      .80%            0.0064              
+             -------------- -------------- -------------        Inspection Code:                          Import Profit Elimination    -3.80%           -0.0305              
+  Pack Type:   CARTON(S)       CARTON(S)                              Product #:                                       WGS SHENZHEN     5.00%            0.0401              
+   Qty (ea):             14             14                             Each Wgt: 4.000                                    Royalty %                      0.0000              
+  Pack Cost:        12.6448        12.6448                              Net Wgt: 3.500                                 Freight Rate     55.7800CR        0.0841              
+Cubic Meter:        0.02111        0.02111                          Net Net Wgt:                                        Duty Amount                      0.0000              
+ Cubic Feet:        0.74549        0.74549                       Modular Length:                                        LANDED COST                      0.9020              
+ Weight KGS:        4.00000        3.50000                        Modular Width:                                          Reserve %      .13%            0.0012              
+ Weight LBS:        8.81849        7.71618                       Modular Height:                                   LANDED + RESERVE                      0.9032              
+Pack Length:         34.000         34.000                             Case UPC:                                    Storage Expense      .00%            0.0000              
+ Pack Width:         27.000         27.000                            Pallet Ti:     6                                   STORE COST                      0.9032              
+Pack Height:         23.000         23.000                            Pallet Hi:     7                                      MARKUP%                     69.6913              
+                                                                                                      Import 9 Digit Vendor Freight     2.23%            0.0201              
+Item (L x W x H):     2.870    13.970    19.380                                                        STORE COST w/ Freight Factor                      0.9233              
+                                                                                                     MARKUP%-Freight Factor Applied                     69.0168              
+ Total Cartons per Line: 710                                                                                                 RETAIL                      2.9800              
+       Quoted each Cost: 0.8100                                   POLYBAG DIRECT PRINT : Not Applicable                                                
+                                                        
+
+
+
+
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart ConfidentialPurchase Order: 1003051195                                                      WAL-MART INC. USA                                      Page: 3
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:18 By: YD8R
+      Quote Id: 21561551                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:49:58 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                                                                        
+       Item Id: 685925897                                                                                               
+       Case Id:                                                                                                         
+  Vendor Stock: 12775                                                                                                   
+Assortment Ind: Single Item Pack                                                                                        
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                   QUANTITY     ITEM NBR                                               MFG STOCK NBR        PRODUCT NBR           UPC NBR
+                                      VNDR STK NBR         ITEM DESCRIPTION1                                 ITEM DESCRIPTION2                        TICKET DESCRIPTION
+                                           UPC DESCRIPTION           SIGNING DESCRIPTION                         UOM QTY       UOM CODE
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                         14     685925897                                                                                    0194689127759
+                                      12775                6CT BUBBLES                                                                                                    
+                                           6CTBUBBLES                MERCHANDISE                                  1.0000       EA
+_____________________________________________________________________________________________________________________________________________________________________________
+ PACK COMMENTS:              GENERAL COMMENTS:
+Wal-Mart type (PICO)         PRODUCT LIABILITY INSURANCE REQUIRED                                                                                        
+                             MASS PRODUCTION TESTING REQUIRED                                                     
+                             FACTORY PREQUALIFICATION REQUIRED                                    
+                             BAR CODE LABEL REQUIRED ON EACH EXPORT CARTON
+Letter of Credit             6CT BUBBLES
+_____________________________________________________________________________________________________________________________________________________________________________
+ PACK FACTORY: 36111991
+    NINGBO BEILUN QIANYUAN STATIONERY CO.,LTD
+    NO 78 NANHAI ROAD, XINQI TOWN
+    BEILUN DISTRICT NINGBO CHINA
+    NINGBO ZJ 315000 CN
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart ConfidentialPurchase Order: 1003051184                                                      WAL-MART INC. USA                                      Page: 1
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:18 By: YD8R
+      Quote Id: 21561531                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:55:00 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+   Division: 12                                  Ordering Buyer: KAYLA  KOCHAN                                            Credit Office: WGS SHENZHEN
+ Department: 18                                  Managing Buyer: PAIGE  CHANCE                                         Logistics Office: WGS SHENZHEN
+Destination: UNITED STATES                          Vendor Name: WEVEEL LLC                                             Creation Office: WAL-MART STORES INC
+Host Vendor: 019206-180                              Class Type: A-OVERSEAS MANAGED
+VENDOR#:   36122801          BANK:                         PRIMARY BENEFICIARY: 36122801 SECONDARY BENEFICIARY:        BUYING AGENT1: 881            BUYING AGENT2:        
+.......                      .....                         ....................          ......................        ..............                ..............
+WEVEEL LLC                                                 WEVEEL LLC                                                  WGS SHENZHEN                  
+20 N PENNSYLVANIA AVE                                      20 N PENNSYLVANIA AVE                                       TOWER A UPPERHILLS                                        
+MORRISVILLE PA 190671110                                   MORRISVILLE PA 190671110                                    SOUTH AREA, 5TH FLOOR, NO. 5                              
+UNITED STATES                                              UNITED STATES                                               HUANGGANG ROAD                                            
+                                                                                                                       FUTIAN DISTRICT                                           
+                                                                                                                       SHENZHEN GD 518031 CHINA                                  
+_________________________________________________________________________________________________________________________________________________________________________________
+Notes:               General Comments
+Misc comments        QUOTE COPIED FROM TEMPLATE: 20822637
+Acceptance Clause    This PO will be deemed as accepted unless the supplier notifies the managing office of any requested changes within ten calendar days from
+                     the purchase order creation date. Also, Wal-Mart should not be held liable for any data entry errors in the PO.
+Security             Supplier is responsible for factory  & container security until such time as the container/merchandise is delivered to the ocean terminal,
+                     authorized yard, or consolidation point.  Immediately report container seal changes to the Origin Cargo Manager.
+_________________________________________________________________________________________________________________________________________________________________________________
+DESTINATION                    VENDOR       MASTER   QUANTITY      TOTAL       TOTAL            TOTAL             TOTAL             TOTAL             TOTAL             TOTAL
+                               SHIP DATE    CARTONS   (EA.)       VOLUME      WEIGHT        NET FIRST            LANDED             STORE            RETAIL       STORE GROSS
+                                  CANCEL DATE                     IN CBM      IN KGS.            COST              COST              COST              COST            MARGIN
+_________________________________________________________________________________________________________________________________________________________________________________
+SUFFOLK-FLOW                   08/17/2026     1,064    14,896    22.4610      4256.00         11,945.10         13,436.19         13,454.07         44,390.08        30,936.01USD
+                                   08/24/2026                   793.2027(feet)                          
+  Whse Ship Date: 10/05/2026                                 Country of origin: CHINA                            Place of Possession: NINGBO
+Whse Cancel Date: 10/12/2026                                      Consolidator: EXPEDITORS                                  Incoterm: FOB
+    Loading Port: NINGBO                                        Deconsolidator:                                               Season:  
+  Discharge Port:                                                       Broker: BARTHCO INTERNATIONAL, INC.              Event(Date): GMCMASWK40(10/19/2026)
+      Entry Port:                                             Storage Facility:                                        In Store Date: 10/12/2026
+  Transport Mode: OCEAN                                        In Storage Date:                                             WMT Week: 37
+  Warehouse Nmbr: 00000                                      Storage Day Count:                                                  OTB: 2026/10   
+         PO Type: 43                                               Payment Ref:                                               Sample: N
+  Purchase Order: 1003051184                                    Payment Method: Open Account - Cargo Receipt         Business Format: WALMART/SC
+  Container Size: 40' - DRY                                       Net Days Due: 54                           Total Store Cost w/9 FF:    13,753.48USD
+                                                                      Ship Nbr: 1                    Total Store Gross Margin w/9 FF:    30,636.60USD
+
+
+FACTORY: 36111991
+   NINGBO BEILUN QIANYUAN STATIONERY CO.,LTD
+   NO 78 NANHAI ROAD, XINQI TOWN                                                                                                                                             
+   BEILUN DISTRICT NINGBO CHINA                                                                                                                                              
+   NINGBO ZJ 315000 CN                                                                                                                                                       
+
+Ship Comments:
+--------------
+Wal-Mart type (POCO)         PRODUCT LIABILITY INSURANCE REQUIRED                                                                                        
+                             MASS PRODUCTION TESTING REQUIRED                                                     
+                             FACTORY PREQUALIFICATION REQUIRED                                    
+                             BAR CODE LABEL REQUIRED ON EACH EXPORT CARTON
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart ConfidentialPurchase Order: 1003051184                                                      WAL-MART INC. USA                                      Page: 2
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:18 By: YD8R
+      Quote Id: 21561531                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:55:00 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+PRODUCT: 6CT BUBBLES                                                            PRODUCT #: 1
+PRODUCT CLASSIFICATION: 100% bubbles                                                                                                                                          
+Customs program Type: DEFAULT CUSTOMS VALUE
+_____________________________________________________________________________________________________________________________________________________________________________
+TARIFF#         CUSTOMS DESCRIPTION
+_____________________________________________________________________________________________________________________________________________________________________________
+9503.00.00.73    "CHLD PROD" DEFINED IN 15 U.S.C. 2025: OTH THAN INFLATABLE BALLS, ETC.; AGES 3 - 12 YRS
+     COMMON NAME: BUBBLES
+     MATERIAL DESC: 100% bubbles                                                          
+     100.0000%  bubbles                                                               
+                                              CLASSIFIER TYPE: COPIED QUOTE                     ORIGIN COUNTRY: CN        QUOTA CATG:             VISA NUMBER:       
+     DUTY TYPE: REGULAR                    DUTY%:   0.00% DUTY VALUE: 0.8019                          DUTY WGT: 0.0000(KG)     DUTY/KG: 0.0000
+                DUTIABLE:Y                                                                            DUTY QTY: 6.0000(EA)     DUTY/EA: 0.0000
+     HQ RULING NUMBER:                                            PORT RULING NUMBER:                                  ENTRY NUMBER: 
+
+9503.00.00.73    "CHLD PROD" DEFINED IN 15 U.S.C. 2025: OTH THAN INFLATABLE BALLS, ETC.; AGES 3 - 12 YRS
+     COMMON NAME: BUBBLES
+     MATERIAL DESC: 100% bubbles                                                          
+     100.0000%  bubbles                                                               
+                                              CLASSIFIER TYPE: WALMART                          ORIGIN COUNTRY: CN        QUOTA CATG:             VISA NUMBER:       
+     DUTY TYPE: REGULAR                    DUTY%:   0.00% DUTY VALUE: 0.8019                          DUTY WGT: 0.0000(KG)     DUTY/KG: 0.0000
+                DUTIABLE:Y                                                                            DUTY QTY: 6.0000(EA)     DUTY/EA: 0.0000
+     HQ RULING NUMBER:                                            PORT RULING NUMBER:                                  ENTRY NUMBER: 
+_____________________________________________________________________________________________________________________________________________________________________________
+Pack Description: 6CT BUBBLES                                   FINELINE:0354     Pack #: 1                                                               USD                
+   Product Desc1: 6CT BUBBLES                                                                                            FIRST COST                      0.8100              
+   Product Desc2:                                                                                             Defective Allowance %     1.00%            0.0081              
+     Patent Info:                                                                                    Vendor Paid Freight (old FOB C                      0.0000              
+                                                                                                                     NET FIRST COST                      0.8019              
+             VENDOR PACK    WAREHOUSE PACK INTERIOR PACK             Old Qs Nbr: 001-9475652-00                     Brokerage, Ins.      .80%            0.0064              
+             -------------- -------------- -------------        Inspection Code:                          Import Profit Elimination    -3.80%           -0.0305              
+  Pack Type:   CARTON(S)       CARTON(S)                              Product #:                                       WGS SHENZHEN     5.00%            0.0401              
+   Qty (ea):             14             14                             Each Wgt: 4.000                                    Royalty %                      0.0000              
+  Pack Cost:        12.6448        12.6448                              Net Wgt: 3.500                                 Freight Rate     55.7800CR        0.0841              
+Cubic Meter:        0.02111        0.02111                          Net Net Wgt:                                        Duty Amount                      0.0000              
+ Cubic Feet:        0.74549        0.74549                       Modular Length:                                        LANDED COST                      0.9020              
+ Weight KGS:        4.00000        3.50000                        Modular Width:                                          Reserve %      .13%            0.0012              
+ Weight LBS:        8.81849        7.71618                       Modular Height:                                   LANDED + RESERVE                      0.9032              
+Pack Length:         34.000         34.000                             Case UPC:                                    Storage Expense      .00%            0.0000              
+ Pack Width:         27.000         27.000                            Pallet Ti:     6                                   STORE COST                      0.9032              
+Pack Height:         23.000         23.000                            Pallet Hi:     7                                      MARKUP%                     69.6913              
+                                                                                                      Import 9 Digit Vendor Freight     2.23%            0.0201              
+Item (L x W x H):     2.870    13.970    19.380                                                        STORE COST w/ Freight Factor                      0.9233              
+                                                                                                     MARKUP%-Freight Factor Applied                     69.0168              
+ Total Cartons per Line: 1064                                                                                                RETAIL                      2.9800              
+       Quoted each Cost: 0.8100                                   POLYBAG DIRECT PRINT : Not Applicable                                                
+                                                        
+
+
+
+
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart ConfidentialPurchase Order: 1003051184                                                      WAL-MART INC. USA                                      Page: 3
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:18 By: YD8R
+      Quote Id: 21561531                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:55:00 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                                                                        
+       Item Id: 685925897                                                                                               
+       Case Id:                                                                                                         
+  Vendor Stock: 12775                                                                                                   
+Assortment Ind: Single Item Pack                                                                                        
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                   QUANTITY     ITEM NBR                                               MFG STOCK NBR        PRODUCT NBR           UPC NBR
+                                      VNDR STK NBR         ITEM DESCRIPTION1                                 ITEM DESCRIPTION2                        TICKET DESCRIPTION
+                                           UPC DESCRIPTION           SIGNING DESCRIPTION                         UOM QTY       UOM CODE
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                         14     685925897                                                                                    0194689127759
+                                      12775                6CT BUBBLES                                                                                                    
+                                           6CTBUBBLES                MERCHANDISE                                  1.0000       EA
+_____________________________________________________________________________________________________________________________________________________________________________
+ PACK COMMENTS:              GENERAL COMMENTS:
+Wal-Mart type (PICO)         PRODUCT LIABILITY INSURANCE REQUIRED                                                                                        
+                             MASS PRODUCTION TESTING REQUIRED                                                     
+                             FACTORY PREQUALIFICATION REQUIRED                                    
+                             BAR CODE LABEL REQUIRED ON EACH EXPORT CARTON
+Letter of Credit             6CT BUBBLES
+_____________________________________________________________________________________________________________________________________________________________________________
+ PACK FACTORY: 36111991
+    NINGBO BEILUN QIANYUAN STATIONERY CO.,LTD
+    NO 78 NANHAI ROAD, XINQI TOWN
+    BEILUN DISTRICT NINGBO CHINA
+    NINGBO ZJ 315000 CN
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart ConfidentialPurchase Order: 1003051186                                                      WAL-MART INC. USA                                      Page: 1
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:19 By: YD8R
+      Quote Id: 21561533                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:55:00 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+   Division: 12                                  Ordering Buyer: KAYLA  KOCHAN                                            Credit Office: WGS SHENZHEN
+ Department: 18                                  Managing Buyer: PAIGE  CHANCE                                         Logistics Office: WGS SHENZHEN
+Destination: UNITED STATES                          Vendor Name: WEVEEL LLC                                             Creation Office: WAL-MART STORES INC
+Host Vendor: 019206-180                              Class Type: A-OVERSEAS MANAGED
+VENDOR#:   36122801          BANK:                         PRIMARY BENEFICIARY: 36122801 SECONDARY BENEFICIARY:        BUYING AGENT1: 881            BUYING AGENT2:        
+.......                      .....                         ....................          ......................        ..............                ..............
+WEVEEL LLC                                                 WEVEEL LLC                                                  WGS SHENZHEN                  
+20 N PENNSYLVANIA AVE                                      20 N PENNSYLVANIA AVE                                       TOWER A UPPERHILLS                                        
+MORRISVILLE PA 190671110                                   MORRISVILLE PA 190671110                                    SOUTH AREA, 5TH FLOOR, NO. 5                              
+UNITED STATES                                              UNITED STATES                                               HUANGGANG ROAD                                            
+                                                                                                                       FUTIAN DISTRICT                                           
+                                                                                                                       SHENZHEN GD 518031 CHINA                                  
+_________________________________________________________________________________________________________________________________________________________________________________
+Notes:               General Comments
+Misc comments        QUOTE COPIED FROM TEMPLATE: 20822637
+Acceptance Clause    This PO will be deemed as accepted unless the supplier notifies the managing office of any requested changes within ten calendar days from
+                     the purchase order creation date. Also, Wal-Mart should not be held liable for any data entry errors in the PO.
+Security             Supplier is responsible for factory  & container security until such time as the container/merchandise is delivered to the ocean terminal,
+                     authorized yard, or consolidation point.  Immediately report container seal changes to the Origin Cargo Manager.
+_________________________________________________________________________________________________________________________________________________________________________________
+DESTINATION                    VENDOR       MASTER   QUANTITY      TOTAL       TOTAL            TOTAL             TOTAL             TOTAL             TOTAL             TOTAL
+                               SHIP DATE    CARTONS   (EA.)       VOLUME      WEIGHT        NET FIRST            LANDED             STORE            RETAIL       STORE GROSS
+                                  CANCEL DATE                     IN CBM      IN KGS.            COST              COST              COST              COST            MARGIN
+_________________________________________________________________________________________________________________________________________________________________________________
+MOBILE FLOW                    08/18/2026     1,204    16,856    25.4164      4816.00         13,516.83         15,204.11         15,224.34         50,230.88        35,006.54USD
+                                   08/25/2026                   897.5717(feet)                          
+  Whse Ship Date: 10/05/2026                                 Country of origin: CHINA                            Place of Possession: NINGBO
+Whse Cancel Date: 10/12/2026                                      Consolidator: EXPEDITORS                                  Incoterm: FOB
+    Loading Port: NINGBO                                        Deconsolidator:                                               Season:  
+  Discharge Port:                                                       Broker: EXPEDITORS                               Event(Date): GMCMASWK40(10/19/2026)
+      Entry Port:                                             Storage Facility:                                        In Store Date: 10/12/2026
+  Transport Mode: OCEAN                                        In Storage Date:                                             WMT Week: 37
+  Warehouse Nmbr: 00000                                      Storage Day Count:                                                  OTB: 2026/10   
+         PO Type: 43                                               Payment Ref:                                               Sample: N
+  Purchase Order: 1003051186                                    Payment Method: Open Account - Cargo Receipt         Business Format: WALMART/SC
+  Container Size: 40' - DRY                                       Net Days Due: 54                           Total Store Cost w/9 FF:    15,563.14USD
+                                                                      Ship Nbr: 1                    Total Store Gross Margin w/9 FF:    34,667.74USD
+
+
+FACTORY: 36111991
+   NINGBO BEILUN QIANYUAN STATIONERY CO.,LTD
+   NO 78 NANHAI ROAD, XINQI TOWN                                                                                                                                             
+   BEILUN DISTRICT NINGBO CHINA                                                                                                                                              
+   NINGBO ZJ 315000 CN                                                                                                                                                       
+
+Ship Comments:
+--------------
+Wal-Mart type (POCO)         PRODUCT LIABILITY INSURANCE REQUIRED                                                                                        
+                             MASS PRODUCTION TESTING REQUIRED                                                     
+                             FACTORY PREQUALIFICATION REQUIRED                                    
+                             BAR CODE LABEL REQUIRED ON EACH EXPORT CARTON
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart ConfidentialPurchase Order: 1003051186                                                      WAL-MART INC. USA                                      Page: 2
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:19 By: YD8R
+      Quote Id: 21561533                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:55:00 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+PRODUCT: 6CT BUBBLES                                                            PRODUCT #: 1
+PRODUCT CLASSIFICATION: 100% bubbles                                                                                                                                          
+Customs program Type: DEFAULT CUSTOMS VALUE
+_____________________________________________________________________________________________________________________________________________________________________________
+TARIFF#         CUSTOMS DESCRIPTION
+_____________________________________________________________________________________________________________________________________________________________________________
+9503.00.00.73    "CHLD PROD" DEFINED IN 15 U.S.C. 2025: OTH THAN INFLATABLE BALLS, ETC.; AGES 3 - 12 YRS
+     COMMON NAME: BUBBLES
+     MATERIAL DESC: 100% bubbles                                                          
+     100.0000%  bubbles                                                               
+                                              CLASSIFIER TYPE: COPIED QUOTE                     ORIGIN COUNTRY: CN        QUOTA CATG:             VISA NUMBER:       
+     DUTY TYPE: REGULAR                    DUTY%:   0.00% DUTY VALUE: 0.8019                          DUTY WGT: 0.0000(KG)     DUTY/KG: 0.0000
+                DUTIABLE:Y                                                                            DUTY QTY: 6.0000(EA)     DUTY/EA: 0.0000
+     HQ RULING NUMBER:                                            PORT RULING NUMBER:                                  ENTRY NUMBER: 
+
+9503.00.00.73    "CHLD PROD" DEFINED IN 15 U.S.C. 2025: OTH THAN INFLATABLE BALLS, ETC.; AGES 3 - 12 YRS
+     COMMON NAME: BUBBLES
+     MATERIAL DESC: 100% bubbles                                                          
+     100.0000%  bubbles                                                               
+                                              CLASSIFIER TYPE: WALMART                          ORIGIN COUNTRY: CN        QUOTA CATG:             VISA NUMBER:       
+     DUTY TYPE: REGULAR                    DUTY%:   0.00% DUTY VALUE: 0.8019                          DUTY WGT: 0.0000(KG)     DUTY/KG: 0.0000
+                DUTIABLE:Y                                                                            DUTY QTY: 6.0000(EA)     DUTY/EA: 0.0000
+     HQ RULING NUMBER:                                            PORT RULING NUMBER:                                  ENTRY NUMBER: 
+_____________________________________________________________________________________________________________________________________________________________________________
+Pack Description: 6CT BUBBLES                                   FINELINE:0354     Pack #: 1                                                               USD                
+   Product Desc1: 6CT BUBBLES                                                                                            FIRST COST                      0.8100              
+   Product Desc2:                                                                                             Defective Allowance %     1.00%            0.0081              
+     Patent Info:                                                                                    Vendor Paid Freight (old FOB C                      0.0000              
+                                                                                                                     NET FIRST COST                      0.8019              
+             VENDOR PACK    WAREHOUSE PACK INTERIOR PACK             Old Qs Nbr: 001-9475654-00                     Brokerage, Ins.      .80%            0.0064              
+             -------------- -------------- -------------        Inspection Code:                          Import Profit Elimination    -3.80%           -0.0305              
+  Pack Type:   CARTON(S)       CARTON(S)                              Product #:                                       WGS SHENZHEN     5.00%            0.0401              
+   Qty (ea):             14             14                             Each Wgt: 4.000                                    Royalty %                      0.0000              
+  Pack Cost:        12.6448        12.6448                              Net Wgt: 3.500                                 Freight Rate     55.7800CR        0.0841              
+Cubic Meter:        0.02111        0.02111                          Net Net Wgt:                                        Duty Amount                      0.0000              
+ Cubic Feet:        0.74549        0.74549                       Modular Length:                                        LANDED COST                      0.9020              
+ Weight KGS:        4.00000        3.50000                        Modular Width:                                          Reserve %      .13%            0.0012              
+ Weight LBS:        8.81849        7.71618                       Modular Height:                                   LANDED + RESERVE                      0.9032              
+Pack Length:         34.000         34.000                             Case UPC:                                    Storage Expense      .00%            0.0000              
+ Pack Width:         27.000         27.000                            Pallet Ti:     6                                   STORE COST                      0.9032              
+Pack Height:         23.000         23.000                            Pallet Hi:     7                                      MARKUP%                     69.6913              
+                                                                                                      Import 9 Digit Vendor Freight     2.23%            0.0201              
+Item (L x W x H):     2.870    13.970    19.380                                                        STORE COST w/ Freight Factor                      0.9233              
+                                                                                                     MARKUP%-Freight Factor Applied                     69.0168              
+ Total Cartons per Line: 1204                                                                                                RETAIL                      2.9800              
+       Quoted each Cost: 0.8100                                   POLYBAG DIRECT PRINT : Not Applicable                                                
+                                                        
+
+
+
+
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart ConfidentialPurchase Order: 1003051186                                                      WAL-MART INC. USA                                      Page: 3
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:19 By: YD8R
+      Quote Id: 21561533                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:55:00 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                                                                        
+       Item Id: 685925897                                                                                               
+       Case Id:                                                                                                         
+  Vendor Stock: 12775                                                                                                   
+Assortment Ind: Single Item Pack                                                                                        
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                   QUANTITY     ITEM NBR                                               MFG STOCK NBR        PRODUCT NBR           UPC NBR
+                                      VNDR STK NBR         ITEM DESCRIPTION1                                 ITEM DESCRIPTION2                        TICKET DESCRIPTION
+                                           UPC DESCRIPTION           SIGNING DESCRIPTION                         UOM QTY       UOM CODE
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                         14     685925897                                                                                    0194689127759
+                                      12775                6CT BUBBLES                                                                                                    
+                                           6CTBUBBLES                MERCHANDISE                                  1.0000       EA
+_____________________________________________________________________________________________________________________________________________________________________________
+ PACK COMMENTS:              GENERAL COMMENTS:
+Wal-Mart type (PICO)         PRODUCT LIABILITY INSURANCE REQUIRED                                                                                        
+                             MASS PRODUCTION TESTING REQUIRED                                                     
+                             FACTORY PREQUALIFICATION REQUIRED                                    
+                             BAR CODE LABEL REQUIRED ON EACH EXPORT CARTON
+Letter of Credit             6CT BUBBLES
+_____________________________________________________________________________________________________________________________________________________________________________
+ PACK FACTORY: 36111991
+    NINGBO BEILUN QIANYUAN STATIONERY CO.,LTD
+    NO 78 NANHAI ROAD, XINQI TOWN
+    BEILUN DISTRICT NINGBO CHINA
+    NINGBO ZJ 315000 CN
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart ConfidentialPurchase Order: 1003051188                                                      WAL-MART INC. USA                                      Page: 1
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:19 By: YD8R
+      Quote Id: 21561534                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:36:53 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+   Division: 12                                  Ordering Buyer: KAYLA  KOCHAN                                            Credit Office: WGS SHENZHEN
+ Department: 18                                  Managing Buyer: PAIGE  CHANCE                                         Logistics Office: WGS SHENZHEN
+Destination: UNITED STATES                          Vendor Name: WEVEEL LLC                                             Creation Office: WAL-MART STORES INC
+Host Vendor: 019206-180                              Class Type: A-OVERSEAS MANAGED
+VENDOR#:   36122801          BANK:                         PRIMARY BENEFICIARY: 36122801 SECONDARY BENEFICIARY:        BUYING AGENT1: 881            BUYING AGENT2:        
+.......                      .....                         ....................          ......................        ..............                ..............
+WEVEEL LLC                                                 WEVEEL LLC                                                  WGS SHENZHEN                  
+20 N PENNSYLVANIA AVE                                      20 N PENNSYLVANIA AVE                                       TOWER A UPPERHILLS                                        
+MORRISVILLE PA 190671110                                   MORRISVILLE PA 190671110                                    SOUTH AREA, 5TH FLOOR, NO. 5                              
+UNITED STATES                                              UNITED STATES                                               HUANGGANG ROAD                                            
+                                                                                                                       FUTIAN DISTRICT                                           
+                                                                                                                       SHENZHEN GD 518031 CHINA                                  
+_________________________________________________________________________________________________________________________________________________________________________________
+Notes:               General Comments
+Misc comments        QUOTE COPIED FROM TEMPLATE: 20822637
+Acceptance Clause    This PO will be deemed as accepted unless the supplier notifies the managing office of any requested changes within ten calendar days from
+                     the purchase order creation date. Also, Wal-Mart should not be held liable for any data entry errors in the PO.
+Security             Supplier is responsible for factory  & container security until such time as the container/merchandise is delivered to the ocean terminal,
+                     authorized yard, or consolidation point.  Immediately report container seal changes to the Origin Cargo Manager.
+_________________________________________________________________________________________________________________________________________________________________________________
+DESTINATION                    VENDOR       MASTER   QUANTITY      TOTAL       TOTAL            TOTAL             TOTAL             TOTAL             TOTAL             TOTAL
+                               SHIP DATE    CARTONS   (EA.)       VOLUME      WEIGHT        NET FIRST            LANDED             STORE            RETAIL       STORE GROSS
+                                  CANCEL DATE                     IN CBM      IN KGS.            COST              COST              COST              COST            MARGIN
+_________________________________________________________________________________________________________________________________________________________________________________
+HOUSTON FLOW                   08/20/2026     1,396    19,544    29.4696      5584.00         15,672.33         17,628.69         17,652.14         58,241.12        40,588.98USD
+                                   08/27/2026                 1,040.7091(feet)                          
+  Whse Ship Date: 10/05/2026                                 Country of origin: CHINA                            Place of Possession: NINGBO
+Whse Cancel Date: 10/12/2026                                      Consolidator: EXPEDITORS                                  Incoterm: FOB
+    Loading Port: NINGBO                                        Deconsolidator:                                               Season:  
+  Discharge Port:                                                       Broker: EXPEDITORS                               Event(Date): GMCMASWK40(10/19/2026)
+      Entry Port:                                             Storage Facility:                                        In Store Date: 10/12/2026
+  Transport Mode: OCEAN                                        In Storage Date:                                             WMT Week: 37
+  Warehouse Nmbr: 00000                                      Storage Day Count:                                                  OTB: 2026/10   
+         PO Type: 43                                               Payment Ref:                                               Sample: N
+  Purchase Order: 1003051188                                    Payment Method: Open Account - Cargo Receipt         Business Format: WALMART/SC
+  Container Size: 40' - DRY                                       Net Days Due: 54                           Total Store Cost w/9 FF:    18,044.98USD
+                                                                      Ship Nbr: 1                    Total Store Gross Margin w/9 FF:    40,196.14USD
+
+
+FACTORY: 36111991
+   NINGBO BEILUN QIANYUAN STATIONERY CO.,LTD
+   NO 78 NANHAI ROAD, XINQI TOWN                                                                                                                                             
+   BEILUN DISTRICT NINGBO CHINA                                                                                                                                              
+   NINGBO ZJ 315000 CN                                                                                                                                                       
+
+Ship Comments:
+--------------
+Wal-Mart type (POCO)         PRODUCT LIABILITY INSURANCE REQUIRED                                                                                        
+                             MASS PRODUCTION TESTING REQUIRED                                                     
+                             FACTORY PREQUALIFICATION REQUIRED                                    
+                             BAR CODE LABEL REQUIRED ON EACH EXPORT CARTON
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart ConfidentialPurchase Order: 1003051188                                                      WAL-MART INC. USA                                      Page: 2
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:19 By: YD8R
+      Quote Id: 21561534                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:36:53 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+PRODUCT: 6CT BUBBLES                                                            PRODUCT #: 1
+PRODUCT CLASSIFICATION: 100% bubbles                                                                                                                                          
+Customs program Type: DEFAULT CUSTOMS VALUE
+_____________________________________________________________________________________________________________________________________________________________________________
+TARIFF#         CUSTOMS DESCRIPTION
+_____________________________________________________________________________________________________________________________________________________________________________
+9503.00.00.73    "CHLD PROD" DEFINED IN 15 U.S.C. 2025: OTH THAN INFLATABLE BALLS, ETC.; AGES 3 - 12 YRS
+     COMMON NAME: BUBBLES
+     MATERIAL DESC: 100% bubbles                                                          
+     100.0000%  bubbles                                                               
+                                              CLASSIFIER TYPE: COPIED QUOTE                     ORIGIN COUNTRY: CN        QUOTA CATG:             VISA NUMBER:       
+     DUTY TYPE: REGULAR                    DUTY%:   0.00% DUTY VALUE: 0.8019                          DUTY WGT: 0.0000(KG)     DUTY/KG: 0.0000
+                DUTIABLE:Y                                                                            DUTY QTY: 6.0000(EA)     DUTY/EA: 0.0000
+     HQ RULING NUMBER:                                            PORT RULING NUMBER:                                  ENTRY NUMBER: 
+
+9503.00.00.73    "CHLD PROD" DEFINED IN 15 U.S.C. 2025: OTH THAN INFLATABLE BALLS, ETC.; AGES 3 - 12 YRS
+     COMMON NAME: BUBBLES
+     MATERIAL DESC: 100% bubbles                                                          
+     100.0000%  bubbles                                                               
+                                              CLASSIFIER TYPE: WALMART                          ORIGIN COUNTRY: CN        QUOTA CATG:             VISA NUMBER:       
+     DUTY TYPE: REGULAR                    DUTY%:   0.00% DUTY VALUE: 0.8019                          DUTY WGT: 0.0000(KG)     DUTY/KG: 0.0000
+                DUTIABLE:Y                                                                            DUTY QTY: 6.0000(EA)     DUTY/EA: 0.0000
+     HQ RULING NUMBER:                                            PORT RULING NUMBER:                                  ENTRY NUMBER: 
+_____________________________________________________________________________________________________________________________________________________________________________
+Pack Description: 6CT BUBBLES                                   FINELINE:0354     Pack #: 1                                                               USD                
+   Product Desc1: 6CT BUBBLES                                                                                            FIRST COST                      0.8100              
+   Product Desc2:                                                                                             Defective Allowance %     1.00%            0.0081              
+     Patent Info:                                                                                    Vendor Paid Freight (old FOB C                      0.0000              
+                                                                                                                     NET FIRST COST                      0.8019              
+             VENDOR PACK    WAREHOUSE PACK INTERIOR PACK             Old Qs Nbr: 001-9475655-00                     Brokerage, Ins.      .80%            0.0064              
+             -------------- -------------- -------------        Inspection Code:                          Import Profit Elimination    -3.80%           -0.0305              
+  Pack Type:   CARTON(S)       CARTON(S)                              Product #:                                       WGS SHENZHEN     5.00%            0.0401              
+   Qty (ea):             14             14                             Each Wgt: 4.000                                    Royalty %                      0.0000              
+  Pack Cost:        12.6448        12.6448                              Net Wgt: 3.500                                 Freight Rate     55.7800CR        0.0841              
+Cubic Meter:        0.02111        0.02111                          Net Net Wgt:                                        Duty Amount                      0.0000              
+ Cubic Feet:        0.74549        0.74549                       Modular Length:                                        LANDED COST                      0.9020              
+ Weight KGS:        4.00000        3.50000                        Modular Width:                                          Reserve %      .13%            0.0012              
+ Weight LBS:        8.81849        7.71618                       Modular Height:                                   LANDED + RESERVE                      0.9032              
+Pack Length:         34.000         34.000                             Case UPC:                                    Storage Expense      .00%            0.0000              
+ Pack Width:         27.000         27.000                            Pallet Ti:     6                                   STORE COST                      0.9032              
+Pack Height:         23.000         23.000                            Pallet Hi:     7                                      MARKUP%                     69.6913              
+                                                                                                      Import 9 Digit Vendor Freight     2.23%            0.0201              
+Item (L x W x H):     2.870    13.970    19.380                                                        STORE COST w/ Freight Factor                      0.9233              
+                                                                                                     MARKUP%-Freight Factor Applied                     69.0168              
+ Total Cartons per Line: 1396                                                                                                RETAIL                      2.9800              
+       Quoted each Cost: 0.8100                                   POLYBAG DIRECT PRINT : Not Applicable                                                
+                                                        
+
+
+
+
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart ConfidentialPurchase Order: 1003051188                                                      WAL-MART INC. USA                                      Page: 3
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:19 By: YD8R
+      Quote Id: 21561534                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:36:53 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                                                                        
+       Item Id: 685925897                                                                                               
+       Case Id:                                                                                                         
+  Vendor Stock: 12775                                                                                                   
+Assortment Ind: Single Item Pack                                                                                        
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                   QUANTITY     ITEM NBR                                               MFG STOCK NBR        PRODUCT NBR           UPC NBR
+                                      VNDR STK NBR         ITEM DESCRIPTION1                                 ITEM DESCRIPTION2                        TICKET DESCRIPTION
+                                           UPC DESCRIPTION           SIGNING DESCRIPTION                         UOM QTY       UOM CODE
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                         14     685925897                                                                                    0194689127759
+                                      12775                6CT BUBBLES                                                                                                    
+                                           6CTBUBBLES                MERCHANDISE                                  1.0000       EA
+_____________________________________________________________________________________________________________________________________________________________________________
+ PACK COMMENTS:              GENERAL COMMENTS:
+Wal-Mart type (PICO)         PRODUCT LIABILITY INSURANCE REQUIRED                                                                                        
+                             MASS PRODUCTION TESTING REQUIRED                                                     
+                             FACTORY PREQUALIFICATION REQUIRED                                    
+                             BAR CODE LABEL REQUIRED ON EACH EXPORT CARTON
+Letter of Credit             6CT BUBBLES
+_____________________________________________________________________________________________________________________________________________________________________________
+ PACK FACTORY: 36111991
+    NINGBO BEILUN QIANYUAN STATIONERY CO.,LTD
+    NO 78 NANHAI ROAD, XINQI TOWN
+    BEILUN DISTRICT NINGBO CHINA
+    NINGBO ZJ 315000 CN
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart ConfidentialPurchase Order: 1003051189                                                      WAL-MART INC. USA                                      Page: 1
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:19 By: YD8R
+      Quote Id: 21561536                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:55:36 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+   Division: 12                                  Ordering Buyer: KAYLA  KOCHAN                                            Credit Office: WGS SHENZHEN
+ Department: 18                                  Managing Buyer: PAIGE  CHANCE                                         Logistics Office: WGS SHENZHEN
+Destination: UNITED STATES                          Vendor Name: WEVEEL LLC                                             Creation Office: WAL-MART STORES INC
+Host Vendor: 019206-180                              Class Type: A-OVERSEAS MANAGED
+VENDOR#:   36122801          BANK:                         PRIMARY BENEFICIARY: 36122801 SECONDARY BENEFICIARY:        BUYING AGENT1: 881            BUYING AGENT2:        
+.......                      .....                         ....................          ......................        ..............                ..............
+WEVEEL LLC                                                 WEVEEL LLC                                                  WGS SHENZHEN                  
+20 N PENNSYLVANIA AVE                                      20 N PENNSYLVANIA AVE                                       TOWER A UPPERHILLS                                        
+MORRISVILLE PA 190671110                                   MORRISVILLE PA 190671110                                    SOUTH AREA, 5TH FLOOR, NO. 5                              
+UNITED STATES                                              UNITED STATES                                               HUANGGANG ROAD                                            
+                                                                                                                       FUTIAN DISTRICT                                           
+                                                                                                                       SHENZHEN GD 518031 CHINA                                  
+_________________________________________________________________________________________________________________________________________________________________________________
+Notes:               General Comments
+Misc comments        QUOTE COPIED FROM TEMPLATE: 20822637
+Acceptance Clause    This PO will be deemed as accepted unless the supplier notifies the managing office of any requested changes within ten calendar days from
+                     the purchase order creation date. Also, Wal-Mart should not be held liable for any data entry errors in the PO.
+Security             Supplier is responsible for factory  & container security until such time as the container/merchandise is delivered to the ocean terminal,
+                     authorized yard, or consolidation point.  Immediately report container seal changes to the Origin Cargo Manager.
+_________________________________________________________________________________________________________________________________________________________________________________
+DESTINATION                    VENDOR       MASTER   QUANTITY      TOTAL       TOTAL            TOTAL             TOTAL             TOTAL             TOTAL             TOTAL
+                               SHIP DATE    CARTONS   (EA.)       VOLUME      WEIGHT        NET FIRST            LANDED             STORE            RETAIL       STORE GROSS
+                                  CANCEL DATE                     IN CBM      IN KGS.            COST              COST              COST              COST            MARGIN
+_________________________________________________________________________________________________________________________________________________________________________________
+MIDWEST FLOW- WC               08/30/2026     1,021    14,294    21.5533      4084.00         11,462.36         12,893.19         12,910.34         42,596.12        29,685.78USD
+                                   09/06/2026                   761.1476(feet)                          
+  Whse Ship Date: 10/05/2026                                 Country of origin: CHINA                            Place of Possession: NINGBO
+Whse Cancel Date: 10/12/2026                                      Consolidator: EXPEDITORS                                  Incoterm: FOB
+    Loading Port: NINGBO                                        Deconsolidator:                                               Season:  
+  Discharge Port:                                                       Broker: UPS SUPPLY CHAIN SOLUTIONS, INC.         Event(Date): GMCMASWK40(10/19/2026)
+      Entry Port:                                             Storage Facility:                                        In Store Date: 10/12/2026
+  Transport Mode: OCEAN                                        In Storage Date:                                             WMT Week: 37
+  Warehouse Nmbr: 00000                                      Storage Day Count:                                                  OTB: 2026/10   
+         PO Type: 43                                               Payment Ref:                                               Sample: N
+  Purchase Order: 1003051189                                    Payment Method: Open Account - Cargo Receipt         Business Format: WALMART/SC
+  Container Size: 40' - DRY                                       Net Days Due: 54                           Total Store Cost w/9 FF:    13,197.65USD
+                                                                      Ship Nbr: 1                    Total Store Gross Margin w/9 FF:    29,398.47USD
+
+
+FACTORY: 36111991
+   NINGBO BEILUN QIANYUAN STATIONERY CO.,LTD
+   NO 78 NANHAI ROAD, XINQI TOWN                                                                                                                                             
+   BEILUN DISTRICT NINGBO CHINA                                                                                                                                              
+   NINGBO ZJ 315000 CN                                                                                                                                                       
+
+Ship Comments:
+--------------
+Wal-Mart type (POCO)         PRODUCT LIABILITY INSURANCE REQUIRED                                                                                        
+                             MASS PRODUCTION TESTING REQUIRED                                                     
+                             FACTORY PREQUALIFICATION REQUIRED                                    
+                             BAR CODE LABEL REQUIRED ON EACH EXPORT CARTON
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart ConfidentialPurchase Order: 1003051189                                                      WAL-MART INC. USA                                      Page: 2
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:19 By: YD8R
+      Quote Id: 21561536                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:55:36 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+PRODUCT: 6CT BUBBLES                                                            PRODUCT #: 1
+PRODUCT CLASSIFICATION: 100% bubbles                                                                                                                                          
+Customs program Type: DEFAULT CUSTOMS VALUE
+_____________________________________________________________________________________________________________________________________________________________________________
+TARIFF#         CUSTOMS DESCRIPTION
+_____________________________________________________________________________________________________________________________________________________________________________
+9503.00.00.73    "CHLD PROD" DEFINED IN 15 U.S.C. 2025: OTH THAN INFLATABLE BALLS, ETC.; AGES 3 - 12 YRS
+     COMMON NAME: BUBBLES
+     MATERIAL DESC: 100% bubbles                                                          
+     100.0000%  bubbles                                                               
+                                              CLASSIFIER TYPE: COPIED QUOTE                     ORIGIN COUNTRY: CN        QUOTA CATG:             VISA NUMBER:       
+     DUTY TYPE: REGULAR                    DUTY%:   0.00% DUTY VALUE: 0.8019                          DUTY WGT: 0.0000(KG)     DUTY/KG: 0.0000
+                DUTIABLE:Y                                                                            DUTY QTY: 6.0000(EA)     DUTY/EA: 0.0000
+     HQ RULING NUMBER:                                            PORT RULING NUMBER:                                  ENTRY NUMBER: 
+
+9503.00.00.73    "CHLD PROD" DEFINED IN 15 U.S.C. 2025: OTH THAN INFLATABLE BALLS, ETC.; AGES 3 - 12 YRS
+     COMMON NAME: BUBBLES
+     MATERIAL DESC: 100% bubbles                                                          
+     100.0000%  bubbles                                                               
+                                              CLASSIFIER TYPE: WALMART                          ORIGIN COUNTRY: CN        QUOTA CATG:             VISA NUMBER:       
+     DUTY TYPE: REGULAR                    DUTY%:   0.00% DUTY VALUE: 0.8019                          DUTY WGT: 0.0000(KG)     DUTY/KG: 0.0000
+                DUTIABLE:Y                                                                            DUTY QTY: 6.0000(EA)     DUTY/EA: 0.0000
+     HQ RULING NUMBER:                                            PORT RULING NUMBER:                                  ENTRY NUMBER: 
+_____________________________________________________________________________________________________________________________________________________________________________
+Pack Description: 6CT BUBBLES                                   FINELINE:0354     Pack #: 1                                                               USD                
+   Product Desc1: 6CT BUBBLES                                                                                            FIRST COST                      0.8100              
+   Product Desc2:                                                                                             Defective Allowance %     1.00%            0.0081              
+     Patent Info:                                                                                    Vendor Paid Freight (old FOB C                      0.0000              
+                                                                                                                     NET FIRST COST                      0.8019              
+             VENDOR PACK    WAREHOUSE PACK INTERIOR PACK             Old Qs Nbr: 001-9475657-00                     Brokerage, Ins.      .80%            0.0064              
+             -------------- -------------- -------------        Inspection Code:                          Import Profit Elimination    -3.80%           -0.0305              
+  Pack Type:   CARTON(S)       CARTON(S)                              Product #:                                       WGS SHENZHEN     5.00%            0.0401              
+   Qty (ea):             14             14                             Each Wgt: 4.000                                    Royalty %                      0.0000              
+  Pack Cost:        12.6448        12.6448                              Net Wgt: 3.500                                 Freight Rate     55.7800CR        0.0841              
+Cubic Meter:        0.02111        0.02111                          Net Net Wgt:                                        Duty Amount                      0.0000              
+ Cubic Feet:        0.74549        0.74549                       Modular Length:                                        LANDED COST                      0.9020              
+ Weight KGS:        4.00000        3.50000                        Modular Width:                                          Reserve %      .13%            0.0012              
+ Weight LBS:        8.81849        7.71618                       Modular Height:                                   LANDED + RESERVE                      0.9032              
+Pack Length:         34.000         34.000                             Case UPC:                                    Storage Expense      .00%            0.0000              
+ Pack Width:         27.000         27.000                            Pallet Ti:     6                                   STORE COST                      0.9032              
+Pack Height:         23.000         23.000                            Pallet Hi:     7                                      MARKUP%                     69.6913              
+                                                                                                      Import 9 Digit Vendor Freight     2.23%            0.0201              
+Item (L x W x H):     2.870    13.970    19.380                                                        STORE COST w/ Freight Factor                      0.9233              
+                                                                                                     MARKUP%-Freight Factor Applied                     69.0168              
+ Total Cartons per Line: 1021                                                                                                RETAIL                      2.9800              
+       Quoted each Cost: 0.8100                                   POLYBAG DIRECT PRINT : Not Applicable                                                
+                                                        
+
+
+
+
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart ConfidentialPurchase Order: 1003051189                                                      WAL-MART INC. USA                                      Page: 3
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:19 By: YD8R
+      Quote Id: 21561536                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:55:36 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                                                                        
+       Item Id: 685925897                                                                                               
+       Case Id:                                                                                                         
+  Vendor Stock: 12775                                                                                                   
+Assortment Ind: Single Item Pack                                                                                        
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                   QUANTITY     ITEM NBR                                               MFG STOCK NBR        PRODUCT NBR           UPC NBR
+                                      VNDR STK NBR         ITEM DESCRIPTION1                                 ITEM DESCRIPTION2                        TICKET DESCRIPTION
+                                           UPC DESCRIPTION           SIGNING DESCRIPTION                         UOM QTY       UOM CODE
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                         14     685925897                                                                                    0194689127759
+                                      12775                6CT BUBBLES                                                                                                    
+                                           6CTBUBBLES                MERCHANDISE                                  1.0000       EA
+_____________________________________________________________________________________________________________________________________________________________________________
+ PACK COMMENTS:              GENERAL COMMENTS:
+Wal-Mart type (PICO)         PRODUCT LIABILITY INSURANCE REQUIRED                                                                                        
+                             MASS PRODUCTION TESTING REQUIRED                                                     
+                             FACTORY PREQUALIFICATION REQUIRED                                    
+                             BAR CODE LABEL REQUIRED ON EACH EXPORT CARTON
+Letter of Credit             6CT BUBBLES
+_____________________________________________________________________________________________________________________________________________________________________________
+ PACK FACTORY: 36111991
+    NINGBO BEILUN QIANYUAN STATIONERY CO.,LTD
+    NO 78 NANHAI ROAD, XINQI TOWN
+    BEILUN DISTRICT NINGBO CHINA
+    NINGBO ZJ 315000 CN
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart ConfidentialPurchase Order: 1003051183                                                      WAL-MART INC. USA                                      Page: 1
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:20 By: YD8R
+      Quote Id: 21561530                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:50:00 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+   Division: 12                                  Ordering Buyer: KAYLA  KOCHAN                                            Credit Office: WGS SHENZHEN
+ Department: 18                                  Managing Buyer: PAIGE  CHANCE                                         Logistics Office: WGS SHENZHEN
+Destination: UNITED STATES                          Vendor Name: WEVEEL LLC                                             Creation Office: WAL-MART STORES INC
+Host Vendor: 019206-180                              Class Type: A-OVERSEAS MANAGED
+VENDOR#:   36122801          BANK:                         PRIMARY BENEFICIARY: 36122801 SECONDARY BENEFICIARY:        BUYING AGENT1: 881            BUYING AGENT2:        
+.......                      .....                         ....................          ......................        ..............                ..............
+WEVEEL LLC                                                 WEVEEL LLC                                                  WGS SHENZHEN                  
+20 N PENNSYLVANIA AVE                                      20 N PENNSYLVANIA AVE                                       TOWER A UPPERHILLS                                        
+MORRISVILLE PA 190671110                                   MORRISVILLE PA 190671110                                    SOUTH AREA, 5TH FLOOR, NO. 5                              
+UNITED STATES                                              UNITED STATES                                               HUANGGANG ROAD                                            
+                                                                                                                       FUTIAN DISTRICT                                           
+                                                                                                                       SHENZHEN GD 518031 CHINA                                  
+_________________________________________________________________________________________________________________________________________________________________________________
+Notes:               General Comments
+Misc comments        QUOTE COPIED FROM TEMPLATE: 20822637
+Acceptance Clause    This PO will be deemed as accepted unless the supplier notifies the managing office of any requested changes within ten calendar days from
+                     the purchase order creation date. Also, Wal-Mart should not be held liable for any data entry errors in the PO.
+Security             Supplier is responsible for factory  & container security until such time as the container/merchandise is delivered to the ocean terminal,
+                     authorized yard, or consolidation point.  Immediately report container seal changes to the Origin Cargo Manager.
+_________________________________________________________________________________________________________________________________________________________________________________
+DESTINATION                    VENDOR       MASTER   QUANTITY      TOTAL       TOTAL            TOTAL             TOTAL             TOTAL             TOTAL             TOTAL
+                               SHIP DATE    CARTONS   (EA.)       VOLUME      WEIGHT        NET FIRST            LANDED             STORE            RETAIL       STORE GROSS
+                                  CANCEL DATE                     IN CBM      IN KGS.            COST              COST              COST              COST            MARGIN
+_________________________________________________________________________________________________________________________________________________________________________________
+EASTVALE-FLOW                  09/01/2026       877    12,278    18.5135      3508.00          9,845.73         11,074.76         11,089.49         36,588.44        25,498.95USD
+                                   09/08/2026                   653.7981(feet)                          
+  Whse Ship Date: 10/05/2026                                 Country of origin: CHINA                            Place of Possession: NINGBO
+Whse Cancel Date: 10/12/2026                                      Consolidator: EXPEDITORS                                  Incoterm: FOB
+    Loading Port: NINGBO                                        Deconsolidator:                                               Season:  
+  Discharge Port:                                                       Broker: UPS SUPPLY CHAIN SOLUTIONS, INC.         Event(Date): GMCMASWK40(10/19/2026)
+      Entry Port:                                             Storage Facility:                                        In Store Date: 10/12/2026
+  Transport Mode: OCEAN                                        In Storage Date:                                             WMT Week: 37
+  Warehouse Nmbr: 00000                                      Storage Day Count:                                                  OTB: 2026/10   
+         PO Type: 43                                               Payment Ref:                                               Sample: N
+  Purchase Order: 1003051183                                    Payment Method: Open Account - Cargo Receipt         Business Format: WALMART/SC
+  Container Size: 40' - DRY                                       Net Days Due: 54                           Total Store Cost w/9 FF:    11,336.28USD
+                                                                      Ship Nbr: 1                    Total Store Gross Margin w/9 FF:    25,252.16USD
+
+
+FACTORY: 36111991
+   NINGBO BEILUN QIANYUAN STATIONERY CO.,LTD
+   NO 78 NANHAI ROAD, XINQI TOWN                                                                                                                                             
+   BEILUN DISTRICT NINGBO CHINA                                                                                                                                              
+   NINGBO ZJ 315000 CN                                                                                                                                                       
+
+Ship Comments:
+--------------
+Wal-Mart type (POCO)         PRODUCT LIABILITY INSURANCE REQUIRED                                                                                        
+                             MASS PRODUCTION TESTING REQUIRED                                                     
+                             FACTORY PREQUALIFICATION REQUIRED                                    
+                             BAR CODE LABEL REQUIRED ON EACH EXPORT CARTON
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart ConfidentialPurchase Order: 1003051183                                                      WAL-MART INC. USA                                      Page: 2
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:20 By: YD8R
+      Quote Id: 21561530                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:50:00 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+PRODUCT: 6CT BUBBLES                                                            PRODUCT #: 1
+PRODUCT CLASSIFICATION: 100% bubbles                                                                                                                                          
+Customs program Type: DEFAULT CUSTOMS VALUE
+_____________________________________________________________________________________________________________________________________________________________________________
+TARIFF#         CUSTOMS DESCRIPTION
+_____________________________________________________________________________________________________________________________________________________________________________
+9503.00.00.73    "CHLD PROD" DEFINED IN 15 U.S.C. 2025: OTH THAN INFLATABLE BALLS, ETC.; AGES 3 - 12 YRS
+     COMMON NAME: BUBBLES
+     MATERIAL DESC: 100% bubbles                                                          
+     100.0000%  bubbles                                                               
+                                              CLASSIFIER TYPE: COPIED QUOTE                     ORIGIN COUNTRY: CN        QUOTA CATG:             VISA NUMBER:       
+     DUTY TYPE: REGULAR                    DUTY%:   0.00% DUTY VALUE: 0.8019                          DUTY WGT: 0.0000(KG)     DUTY/KG: 0.0000
+                DUTIABLE:Y                                                                            DUTY QTY: 6.0000(EA)     DUTY/EA: 0.0000
+     HQ RULING NUMBER:                                            PORT RULING NUMBER:                                  ENTRY NUMBER: 
+
+9503.00.00.73    "CHLD PROD" DEFINED IN 15 U.S.C. 2025: OTH THAN INFLATABLE BALLS, ETC.; AGES 3 - 12 YRS
+     COMMON NAME: BUBBLES
+     MATERIAL DESC: 100% bubbles                                                          
+     100.0000%  bubbles                                                               
+                                              CLASSIFIER TYPE: WALMART                          ORIGIN COUNTRY: CN        QUOTA CATG:             VISA NUMBER:       
+     DUTY TYPE: REGULAR                    DUTY%:   0.00% DUTY VALUE: 0.8019                          DUTY WGT: 0.0000(KG)     DUTY/KG: 0.0000
+                DUTIABLE:Y                                                                            DUTY QTY: 6.0000(EA)     DUTY/EA: 0.0000
+     HQ RULING NUMBER:                                            PORT RULING NUMBER:                                  ENTRY NUMBER: 
+_____________________________________________________________________________________________________________________________________________________________________________
+Pack Description: 6CT BUBBLES                                   FINELINE:0354     Pack #: 1                                                               USD                
+   Product Desc1: 6CT BUBBLES                                                                                            FIRST COST                      0.8100              
+   Product Desc2:                                                                                             Defective Allowance %     1.00%            0.0081              
+     Patent Info:                                                                                    Vendor Paid Freight (old FOB C                      0.0000              
+                                                                                                                     NET FIRST COST                      0.8019              
+             VENDOR PACK    WAREHOUSE PACK INTERIOR PACK             Old Qs Nbr: 001-9475651-00                     Brokerage, Ins.      .80%            0.0064              
+             -------------- -------------- -------------        Inspection Code:                          Import Profit Elimination    -3.80%           -0.0305              
+  Pack Type:   CARTON(S)       CARTON(S)                              Product #:                                       WGS SHENZHEN     5.00%            0.0401              
+   Qty (ea):             14             14                             Each Wgt: 4.000                                    Royalty %                      0.0000              
+  Pack Cost:        12.6448        12.6448                              Net Wgt: 3.500                                 Freight Rate     55.7800CR        0.0841              
+Cubic Meter:        0.02111        0.02111                          Net Net Wgt:                                        Duty Amount                      0.0000              
+ Cubic Feet:        0.74549        0.74549                       Modular Length:                                        LANDED COST                      0.9020              
+ Weight KGS:        4.00000        3.50000                        Modular Width:                                          Reserve %      .13%            0.0012              
+ Weight LBS:        8.81849        7.71618                       Modular Height:                                   LANDED + RESERVE                      0.9032              
+Pack Length:         34.000         34.000                             Case UPC:                                    Storage Expense      .00%            0.0000              
+ Pack Width:         27.000         27.000                            Pallet Ti:     6                                   STORE COST                      0.9032              
+Pack Height:         23.000         23.000                            Pallet Hi:     7                                      MARKUP%                     69.6913              
+                                                                                                      Import 9 Digit Vendor Freight     2.23%            0.0201              
+Item (L x W x H):     2.870    13.970    19.380                                                        STORE COST w/ Freight Factor                      0.9233              
+                                                                                                     MARKUP%-Freight Factor Applied                     69.0168              
+ Total Cartons per Line: 877                                                                                                 RETAIL                      2.9800              
+       Quoted each Cost: 0.8100                                   POLYBAG DIRECT PRINT : Not Applicable                                                
+                                                        
+
+
+
+
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart ConfidentialPurchase Order: 1003051183                                                      WAL-MART INC. USA                                      Page: 3
+        Status: ACTIVE                                                                                                           Print Date: 05/22/2026 01:22:20 By: YD8R
+      Quote Id: 21561530                                    /\/\/\/\/\/\/\/\    IMPORT  PURCHASE  ORDER    /\/\/\/\/\/\/\/\     Create Date: 05/20/2026
+   Buy Plan Id:         Buy Trip Id: 11683                                                                                     Revised Date: 05/21/2026 13:50:00 By: AUTOIPOR
+Preclass Status: COMPLETE                                                                                            Preclass Approval Date: 05/21/2026          By: k0g09iy 
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                                                                        
+       Item Id: 685925897                                                                                               
+       Case Id:                                                                                                         
+  Vendor Stock: 12775                                                                                                   
+Assortment Ind: Single Item Pack                                                                                        
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                   QUANTITY     ITEM NBR                                               MFG STOCK NBR        PRODUCT NBR           UPC NBR
+                                      VNDR STK NBR         ITEM DESCRIPTION1                                 ITEM DESCRIPTION2                        TICKET DESCRIPTION
+                                           UPC DESCRIPTION           SIGNING DESCRIPTION                         UOM QTY       UOM CODE
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                         14     685925897                                                                                    0194689127759
+                                      12775                6CT BUBBLES                                                                                                    
+                                           6CTBUBBLES                MERCHANDISE                                  1.0000       EA
+_____________________________________________________________________________________________________________________________________________________________________________
+ PACK COMMENTS:              GENERAL COMMENTS:
+Wal-Mart type (PICO)         PRODUCT LIABILITY INSURANCE REQUIRED                                                                                        
+                             MASS PRODUCTION TESTING REQUIRED                                                     
+                             FACTORY PREQUALIFICATION REQUIRED                                    
+                             BAR CODE LABEL REQUIRED ON EACH EXPORT CARTON
+Letter of Credit             6CT BUBBLES
+_____________________________________________________________________________________________________________________________________________________________________________
+ PACK FACTORY: 36111991
+    NINGBO BEILUN QIANYUAN STATIONERY CO.,LTD
+    NO 78 NANHAI ROAD, XINQI TOWN
+    BEILUN DISTRICT NINGBO CHINA
+    NINGBO ZJ 315000 CN
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_____________________________________________________________________________________________________________________________________________________________________________
+                                                                               Wal-Mart Confidential
